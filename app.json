@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "PomodoroQuarium",
+    "slug": "pomodoroquarium",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": { "package": "com.pomodoroquarium.app" },
+    "ios": { "bundleIdentifier": "com.pomodoroquarium.app", "supportsTablet": true }
+  }
+}
